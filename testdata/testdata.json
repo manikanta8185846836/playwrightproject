@@ -1,0 +1,18 @@
+[
+{
+"testname":"valid login",
+"email":"manikanta.gp76@gmail.com",
+"password":"Mani123",
+"expected":"success"
+},
+
+{
+"testname":"invalid login",
+"email":"advika@gmail.com",
+"password":"pallavi123",
+"expected":"failure"
+}
+
+
+
+]

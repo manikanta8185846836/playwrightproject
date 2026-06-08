@@ -1,0 +1,6 @@
+[
+{"email":"advika3143@gmail.com","password":"Advika123","validity":"valid"},
+{"email":"mani12@gmail.com","password":"kanta","validity":"invalid"},
+{"email":"pallavi@gmail.com","password":"not","validity":"invalid"},
+{"email":"","password":"","validity":"invalid"}
+]

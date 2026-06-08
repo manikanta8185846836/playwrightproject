@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5707","loginpage","chromium","2026-05-22","passed","2026-05-22","","Loginpom.spec.ts","",""
+"","5674","@sanity @regression test1","chromium","2026-05-22","passed","2026-05-22","","tagging.spec.ts","",""
+"","18247","register","chromium","2026-05-22","passed","2026-05-22","","register.spec.ts","",""
+"","4867","test2","chromium","2026-05-22","passed","2026-05-22","","tagging.spec.ts","",""
+"","4691","register @sanity","chromium","2026-05-22","passed","2026-05-22","","register.spec.ts","",""
+"","5193","loginpage @master,@sanity,@regression","chromium","2026-05-22","passed","2026-05-22","","Loginpom.spec.ts","",""
