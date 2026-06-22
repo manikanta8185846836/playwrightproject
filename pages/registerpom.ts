@@ -1,7 +1,8 @@
 import { Page, Locator } from "@playwright/test";
+import { Basepage } from "./basepage";
 
-export class RegisterPage {
-    private readonly Page: Page;
+export class RegisterPage extends Basepage {
+    readonly Page: Page;
     private readonly FirstName: Locator;
     private readonly LastName: Locator;
     private readonly email: Locator;
@@ -15,6 +16,7 @@ export class RegisterPage {
 
 
     constructor(page: Page) {
+        super(page)
         this.Page = page;
         this.FirstName = page.locator('#input-firstname');
         this.LastName = page.locator('#input-lastname');
@@ -29,19 +31,18 @@ export class RegisterPage {
     }
 
     async efirstName(firstname: string) {
-        await this.FirstName.fill(firstname);
+        await this.fillFormField(this.FirstName, firstname);
     }
 
     async elastName(Lastname: string) {
-        await this.LastName.fill(Lastname);
+        await this.fillFormField(this.LastName, Lastname);
     }
-
     async femail(email: string) {
-        await this.email.fill(email);
+        await this.fillFormField(this.email , email);
     }
 
     async Etelephone(phonenumber: string) {
-        await this.Telephone.fill(phonenumber);
+        await this.fillFormField(this.Telephone,phonenumber);
     }
 
     async fpassowrd(Password: string) {

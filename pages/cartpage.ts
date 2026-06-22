@@ -1,11 +1,13 @@
 import { Page,Locator } from "@playwright/test";
+import { Basepage } from "./basepage";
 
-export class cartpage{
+export class cartpage extends Basepage{
 
-private readonly page: Page;
+readonly page: Page;
 private readonly productcheck: Locator;
 
-constructor(page: Page){
+   constructor(page: Page){
+    super(page)
     this.page = page;
     this.productcheck=page.getByText('Samsung galaxy s6');
 

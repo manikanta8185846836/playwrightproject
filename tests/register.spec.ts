@@ -3,7 +3,7 @@ import { RegisterPage } from '../pages/registerpom';
 import { homepom } from '../pages/homepom';
 import { faker } from '@faker-js/faker';
 import { TestConfig } from '../test.config';
-import { randomDataUtil } from '../utils/randomDataGenarator';
+import { randomDataUtil} from '../utils/randomDataGenerator';
 
 test('register @sanity', async ({ page }) => {
     const config = new TestConfig();
