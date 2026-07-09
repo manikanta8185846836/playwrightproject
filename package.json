@@ -1,0 +1,24 @@
+{
+  "name": "playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright automation testing project",
+  "main": "index.js",
+  "scripts": {
+  "test:master": "playwright test --grep @master", 
+  "test:sanity": "playwright test --grep @sanity", 
+  "test:regression": "playwright test --grep @regression", 
+  "test:datadriven": "playwright test --grep @datadriven", 
+  "test:master:headed": "playwright test --grep @master --headed", 
+  "test:sanity:debug": "playwright test --grep @sanity --debug" 
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "@faker-js/faker": "^8.3.1",
+    "csv-parse": "^5.5.0",
+    "typescript": "^5.3.3"
+  }
+}

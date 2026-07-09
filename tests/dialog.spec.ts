@@ -5,10 +5,10 @@ import{expect,test,Locator}from '@playwright/test'
 test('dialogs',async({page})=>{
 await page.goto('https://dotesthere.com/');
 await page.getByRole('link',{name:'JavaScript Alerts'}).click();
-page.on('dialog',(dialog:any)=>{
+page.on('dialog',async(dialog:any)=>{
     console.log(dialog.type())
     console.log(dialog.message());
-    dialog.accept()});
+    await dialog.accept()});
     const text=page.getByText('You successfully clicked an alert');
     expect(text).toHaveText('You successfully clicked an alert');
     await page.getByRole('button',{name:'Click for JS Alert'}).click();

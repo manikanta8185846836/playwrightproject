@@ -7,23 +7,24 @@ export default defineConfig({
   //retries: process.env.CI ? 2 : 0, 
   retries:1, 
   //workers: process.env.CI ? 1 : undefined, 
-  workers: 1, 
+  workers: 1,
   
   reporter: [ 
     ['html'], 
-    ['allure-playwright'], 
-    ['dot'], 
-    ['list'] 
+    //['allure-playwright'], 
+    //['dot'], 
+   // ['list'] 
   ], 
   
   use: { 
-    trace: 'on-first-retry', 
-    screenshot: 'only-on-failure', 
-    video: 'retain-on-failure', 
+    trace: 'off', 
+    screenshot: 'off', 
+    video: 'off', 
     //headless: false, 
     viewport: { width: 1280, height: 720 }, // Set default viewport size for consistency 
     ignoreHTTPSErrors: true, // Ignore SSL errors if necessary 
-    permissions: ['geolocation'], // Set necessary permissions for geolocation-based tests 
+    permissions: ['geolocation'],
+    storageState:'testdata/auth.json' 
   }, 
   
   //grep: /@master/, 

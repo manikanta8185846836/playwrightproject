@@ -7,7 +7,7 @@ export class TestConfig{
     password="Mani123" 
  
     //product details 
-    productName="MacBook" 
+    productName="MacBook"     
     productQuantity="2" 
     totalPrice="$1,204.00" 
 }

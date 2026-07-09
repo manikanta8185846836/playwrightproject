@@ -10,7 +10,8 @@ await page.goto('https://dotesthere.com/');
 
 // below two steps should go parellel to handle multiple windows
 
-const [page1]=await Promise.all([context.waitForEvent('page'),
+const [page1]=await Promise.all
+([context.waitForEvent('page'),
 await page.locator('[onclick="openNewWindow()"]').click()]); 
 
 });

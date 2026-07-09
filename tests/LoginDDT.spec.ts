@@ -9,7 +9,7 @@ const filePath='testdata/testdata.json';
 const Josntestdata= DataProvider.getTestDataFromJson(filePath);
 
 for(const data of Josntestdata){
-test(`data driven:${data.username} @datadriven`,async({page})=>{
+test(`data driven:${data.email} @datadriven`,async({page})=>{
 
 const config =new TestConfig();
 await page.goto(config.appUrl);

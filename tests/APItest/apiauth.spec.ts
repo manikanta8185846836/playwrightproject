@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test'
 
 
 test('barertoken', async ({ request }) => {
-    const barertoken = process.env.GITHUB_TOKEN || ''  // Set GITHUB_TOKEN environment variable
+    const barertoken = process.env.GITHUB_TOKEN || ''
 
     const response=await request.get('https://api.github.com/user', {
         headers:
@@ -17,3 +17,6 @@ const responsebody=await response.json();
 console.log(responsebody)
 
 });
+
+
+

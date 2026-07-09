@@ -3,9 +3,9 @@ import {test,expect}from '@playwright/test';
 test('dia',async({page})=>{
 
 await page.goto('https://dotesthere.com/');
-page.on('dialog',(dialog)=>{ 
+page.on('dialog',async(dialog)=>{ 
 console.log (dialog.message());
-dialog.accept();
+await dialog.accept();
 });
 await page.getByRole('button',{name:'Click for JS Alert'}).click();
 
